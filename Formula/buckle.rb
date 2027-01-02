@@ -1,32 +1,32 @@
 class Buckle < Formula
   desc "Lightweight bootstrapping of servers, with amazing observability and"
   homepage "http://buckle.sierrasoftworks.com/"
-  version "2.25.0"
+  version "3.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
       # tap:darwin-arm64
-      url "https://github.com/SierraSoftworks/buckle/releases/download/v2.25.0/buckle-darwin-arm64"
-      sha256 "bb951982cfb62245554e97fb7a9519fb16eb449058f3b56274de6b110256f2f8"
+      url "https://github.com/SierraSoftworks/buckle/releases/download/v3.0.0/buckle-darwin-arm64"
+      sha256 "a3f5a45c74e07eafb703251e5403385175abcdb48e90dbb3b374fa3618a5b1bc"
     end
     on_intel do
       # tap:darwin-amd64
-      url "https://github.com/SierraSoftworks/buckle/releases/download/v2.25.0/buckle-darwin-amd64"
-      sha256 "bf715cc60f8ae392e0d216554613a7f8fab145e1b292560516fbabe90f8b7329"
+      url "https://github.com/SierraSoftworks/buckle/releases/download/v3.0.0/buckle-darwin-amd64"
+      sha256 "c16a3cb4e79d2d310550e24a4c65527aa11756ad736e77b4bbb14e2e3bae466f"
     end
   end
 
   on_linux do
     on_arm do
       # tap:linux-arm64
-      url "https://github.com/SierraSoftworks/buckle/releases/download/v2.25.0/buckle-linux-arm64"
-      sha256 "f23d80c0a453be40adaea27cbedd4e206dd80dd83d7d053ef78a80d44b624f78"
+      url "https://github.com/SierraSoftworks/buckle/releases/download/v3.0.0/buckle-linux-arm64"
+      sha256 "a61f4b9fe1068b0396e42b7a0ad6df7004754a8b0743a5ccb15b1207c97ee4b6"
     end
     on_intel do
       # tap:linux-amd64
-      url "https://github.com/SierraSoftworks/buckle/releases/download/v2.25.0/buckle-linux-amd64"
-      sha256 "efefcdbe2e169bfad62625ad71409ecd22717d1d3692c6741ab251b2b65e7147"
+      url "https://github.com/SierraSoftworks/buckle/releases/download/v3.0.0/buckle-linux-amd64"
+      sha256 "ebf9f63fcdeb44de33b7664ad937529025dc0bd5ec35e04d54a5cf60256b3263"
     end
   end
 
